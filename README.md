@@ -27,6 +27,19 @@ Validation focus:
 - Test empty, loading and invalid-input states before release.
 - Confirm client and server errors are visible and actionable.
 
+## API contract
+
+The server exposes the project lifecycle through `/api/events`:
+
+| Method | Route | Purpose |
+| --- | --- | --- |
+| GET | `/api/events` | List project records |
+| POST | `/api/events` | Create a project record |
+| PUT | `/api/events/:id` | Update a project record |
+| DELETE | `/api/events/:id` | Remove a project record |
+
+Invalid create and update payloads return a client error instead of being silently accepted.
+
 ## Capability matrix
 
 | Capability | What it demonstrates |
