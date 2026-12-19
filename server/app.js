@@ -1,7 +1,7 @@
 const express = require("express");
 const cors = require("cors");
 
-const OBJECT_ID_PATTERN = /^[a-f\\d]{24}$/i;
+const OBJECT_ID_PATTERN = /^[a-f\d]{24}$/i;
 
 function createApp(Project = require("./models/Project")) {
   const app = express();
